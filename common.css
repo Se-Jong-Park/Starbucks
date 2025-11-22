@@ -1,0 +1,175 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
+
+*:not(.material-icons-round) {
+  font-family: 'Pretendard' !important;
+  color: #333;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+img {
+  display: block;
+}
+a{
+  text-decoration: none;
+}
+.inner {
+  width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  /* background-color: cornflowerblue; */
+}
+
+body {
+  height: 3000px;
+}
+.btn {
+  width: 130px;
+  padding: 10px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: .4s;
+  display: block;
+}
+.btn:hover {
+  background-color: #333;
+  color: #fff;
+  /* text-decoration: underline; */
+}
+
+.btn.btn-reverse {
+  background-color: #333;
+  color: #fff;
+}
+.btn.btn-reverse:hover {
+  background-color: transparent;
+  color: #333;
+}
+
+.btn.btn-white {
+  border-color: #fff;
+  color: #fff;
+}
+.btn.btn-white:hover {
+  background-color: #fff;
+  color: #333;
+}
+
+.btn.btn-gold {
+  border-color: #d0923e;
+  color: #d0923e;
+}
+.btn.btn-gold:hover {
+  background-color: #d0923e;
+  color: #fff;
+}
+
+.btn.btn-green {
+  border-color: #00704a;
+  background-color: #00704a;
+  color: #fff;
+}
+.btn.btn-green:hover {
+  background-color: #fff;
+  color: #00704a;
+}
+
+.back-to-position {
+  opacity: 0;
+  transition: 1s;
+}
+
+.show .back-to-position {
+  opacity: 1;
+}
+
+/* 왼 -> 오 */
+.back-to-position.to-right {
+  transform: translateX(-150px);
+}
+.back-to-position.to-left {
+  transform: translateX(150px);
+}
+.show .back-to-position.delay-1 {
+  transition-delay: .3s;
+}
+.show .back-to-position.delay-2 {
+  transition-delay: .6s;
+}
+.show .back-to-position.delay-3 {
+  transition-delay: .9s;
+}
+.show .back-to-position.delay-4 {
+  transition-delay: 1.2s;
+}
+.show .back-to-position.to-left,
+.show .back-to-position.to-right {
+  transform: translateX(0);
+}
